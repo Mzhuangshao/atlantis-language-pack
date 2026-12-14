@@ -181,5 +181,20 @@
   "advancements.atlantis.structures.in_pillager_outpost.description": "找到水下掠奪者前哨站",
   "advancements.atlantis.structures.in_witch_hut.title": "地心冒險…？",
   "advancements.atlantis.structures.in_witch_hut.description": "找到沼澤屋",
-  "animal_domes_map": "動物圈地圖"
+  "animal_domes_map": "動物圈地圖",
+  "message.atlantis.author.homepage": "[作者主頁] ",
+  "message.atlantis.author.homepage.hover": "點此跳轉作者主頁",
+  "message.atlantis.author.github.hover": "點此跳轉本包的 GitHub 主頁",
+  "message.atlantis.author.modrinth.hover": "點此跳轉本包的 Modrinth 主頁",
+  "message.atlantis.endless_night": "%s%s",
+  "message.atlantis.endless_night.mode": "永夜模式",
+  "message.atlantis.endless_night.enabled": "啟用",
+  "message.atlantis.game_start": "祝你好運！",
+  "message.atlantis.trader.spawn_fail.has_existing": "流浪商人生成點周圍存在其他流浪商人，無法生成",
+  "message.atlantis.trader.spawn_fail.no_player": "主世界沒有玩家，無法生成流浪商人",
+  "message.atlantis.trader.spawn_fail.insufficient_space": "流浪商人生成點周圍空間不足，無法生成",
+  "message.atlantis.trader.spawn_pos": "流浪商人生成點位置 ",
+  "message.atlantis.trader.spawn_success": "%s %s",
+  "message.atlantis.trader.name": "流浪商人",
+  "message.atlantis.trader.spawned": "已生成"
 }

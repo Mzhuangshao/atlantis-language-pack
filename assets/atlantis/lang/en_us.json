@@ -181,5 +181,20 @@
   "advancements.atlantis.structures.in_pillager_outpost.description": "Discover a sunken Pillager Outpost",
   "advancements.atlantis.structures.in_witch_hut.title": "Journey to the Abyss...?",
   "advancements.atlantis.structures.in_witch_hut.description": "Discover a Swamp Hut",
-  "animal_domes_map": "Animal Domes Map"
+  "animal_domes_map": "Animal Domes Map",
+  "message.atlantis.author.homepage": "[Author] ",
+  "message.atlantis.author.homepage.hover": "Click to visit the author's homepage",
+  "message.atlantis.author.github.hover": "Click to visit this pack's GitHub page",
+  "message.atlantis.author.modrinth.hover": "Click to visit this pack's Modrinth page",
+  "message.atlantis.endless_night": "%s %s",
+  "message.atlantis.endless_night.mode": "Endless Night Mode",
+  "message.atlantis.endless_night.enabled": "Enabled",
+  "message.atlantis.game_start": "Good luck!",
+  "message.atlantis.trader.spawn_fail.has_existing": "Another Wandering Trader is already near the spawn point; cannot spawn",
+  "message.atlantis.trader.spawn_fail.no_player": "No players in the Overworld; cannot spawn a Wandering Trader",
+  "message.atlantis.trader.spawn_fail.insufficient_space": "Not enough space around the Wandering Trader spawn point; cannot spawn",
+  "message.atlantis.trader.spawn_pos": "Wandering Trader spawn point: ",
+  "message.atlantis.trader.spawn_success": "%s %s",
+  "message.atlantis.trader.name": "Wandering Trader",
+  "message.atlantis.trader.spawned": "has spawned"
 }

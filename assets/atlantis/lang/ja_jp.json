@@ -181,5 +181,20 @@
   "advancements.atlantis.structures.in_pillager_outpost.description": "水没したピリジャーの前哨基地を見つける",
   "advancements.atlantis.structures.in_witch_hut.title": "地底旅行…？",
   "advancements.atlantis.structures.in_witch_hut.description": "沼地の小屋を見つける",
-  "animal_domes_map": "動物ドームの地図"
+  "animal_domes_map": "動物ドームの地図",
+  "message.atlantis.author.homepage": "[作者ページ] ",
+  "message.atlantis.author.homepage.hover": "クリックして作者のページを開く",
+  "message.atlantis.author.github.hover": "クリックしてこのパックの GitHub ページを開く",
+  "message.atlantis.author.modrinth.hover": "クリックしてこのパックの Modrinth ページを開く",
+  "message.atlantis.endless_night": "%s：%s",
+  "message.atlantis.endless_night.mode": "永夜モード",
+  "message.atlantis.endless_night.enabled": "有効",
+  "message.atlantis.game_start": "幸運を祈る！",
+  "message.atlantis.trader.spawn_fail.has_existing": "行商人のスポーン地点付近に別の行商人がいるため、スポーンできません",
+  "message.atlantis.trader.spawn_fail.no_player": "オーバーワールドにプレイヤーがいないため、行商人をスポーンできません",
+  "message.atlantis.trader.spawn_fail.insufficient_space": "行商人のスポーン地点付近のスペースが不足しているため、スポーンできません",
+  "message.atlantis.trader.spawn_pos": "行商人のスポーン地点 ",
+  "message.atlantis.trader.spawn_success": "%sが%s",
+  "message.atlantis.trader.name": "行商人",
+  "message.atlantis.trader.spawned": "スポーンしました"
 }

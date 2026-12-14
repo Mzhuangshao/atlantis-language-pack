@@ -181,5 +181,20 @@
   "advancements.atlantis.structures.in_pillager_outpost.description": "",
   "advancements.atlantis.structures.in_witch_hut.title": "",
   "advancements.atlantis.structures.in_witch_hut.description": "",
-  "animal_domes_map": ""
+  "animal_domes_map": "",
+  "message.atlantis.author.homepage": "",
+  "message.atlantis.author.homepage.hover": "",
+  "message.atlantis.author.github.hover": "",
+  "message.atlantis.author.modrinth.hover": "",
+  "message.atlantis.endless_night": "",
+  "message.atlantis.endless_night.mode": "",
+  "message.atlantis.endless_night.enabled": "",
+  "message.atlantis.game_start": "",
+  "message.atlantis.trader.spawn_fail.has_existing": "",
+  "message.atlantis.trader.spawn_fail.no_player": "",
+  "message.atlantis.trader.spawn_fail.insufficient_space": "",
+  "message.atlantis.trader.spawn_pos": "",
+  "message.atlantis.trader.spawn_success": "",
+  "message.atlantis.trader.name": "",
+  "message.atlantis.trader.spawned": ""
 }

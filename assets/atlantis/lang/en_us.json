@@ -181,7 +181,7 @@
   "advancements.atlantis.structures.in_pillager_outpost.description": "Discover a sunken Pillager Outpost",
   "advancements.atlantis.structures.in_witch_hut.title": "Journey to the Abyss...?",
   "advancements.atlantis.structures.in_witch_hut.description": "Discover a Swamp Hut",
-  "animal_domes_map": "Animal Domes Map",
+  "item.atlantis.animal_domes_map": "Animal Domes Map",
   "message.atlantis.author.homepage": "[Author] ",
   "message.atlantis.author.homepage.hover": "Click to visit the author's homepage",
   "message.atlantis.author.github.hover": "Click to visit this pack's GitHub page",

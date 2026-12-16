@@ -181,7 +181,7 @@
   "advancements.atlantis.structures.in_pillager_outpost.description": "水没したピリジャーの前哨基地を見つける",
   "advancements.atlantis.structures.in_witch_hut.title": "地底旅行…？",
   "advancements.atlantis.structures.in_witch_hut.description": "沼地の小屋を見つける",
-  "animal_domes_map": "動物ドームの地図",
+  "item.atlantis.animal_domes_map": "動物ドームの地図",
   "message.atlantis.author.homepage": "[作者ページ] ",
   "message.atlantis.author.homepage.hover": "クリックして作者のページを開く",
   "message.atlantis.author.github.hover": "クリックしてこのパックの GitHub ページを開く",

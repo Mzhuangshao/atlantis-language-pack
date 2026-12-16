@@ -181,7 +181,7 @@
   "advancements.atlantis.structures.in_pillager_outpost.description": "找到水下掠奪者前哨站",
   "advancements.atlantis.structures.in_witch_hut.title": "地心冒險…？",
   "advancements.atlantis.structures.in_witch_hut.description": "找到沼澤小屋",
-  "animal_domes_map": "動物圈地圖",
+  "item.atlantis.animal_domes_map": "動物圈地圖",
   "message.atlantis.author.homepage": "[作者主頁] ",
   "message.atlantis.author.homepage.hover": "點此前往作者主頁",
   "message.atlantis.author.github.hover": "點此前往本包的 GitHub 主頁",
